@@ -1,0 +1,28 @@
+{
+    "name": "electrobun-react-tailwind-vite",
+    "version": "1.0.0",
+    "description": "Master Theorem calculator: an Electrobun desktop app running on the Bun runtime (Bun main process, system webview), with React, Tailwind CSS and Vite",
+    "scripts": {
+        "app": "electrobun run",
+        "dev": "electrobun dev --watch",
+        "predev": "electrobun prepare",
+        "prebuild": "bun scripts/clean.ts && electrobun prepare",
+        "postinstall": "electrobun prepare",
+        "build": "vite build && electrobun build"
+    },
+    "dependencies": {
+        "react": "^18.3.1",
+        "react-dom": "^18.3.1"
+    },
+    "devDependencies": {
+        "@tailwindcss/vite": "^4.3.5",
+        "@types/bun": "1.4.5",
+        "@types/react": "^18.3.32",
+        "@types/react-dom": "^18.3.7",
+        "@vitejs/plugin-react": "^5.2.0",
+        "electrobun": "^2.0.8",
+        "tailwindcss": "^4.3.5",
+        "typescript": "^7.0.2",
+        "vite": "^7.3.8"
+    }
+}

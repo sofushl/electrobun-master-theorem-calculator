@@ -1,0 +1,165 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #e0e0e0;
+  background: #1e1e1e;
+  color-scheme: dark;
+}
+
+.master-theorem {
+  --background: #252525;
+  --border: #3d3d3d;
+  --muted: #a0a0a0;
+  --accent: #dc6666;
+
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 640px;
+  margin: 32px auto;
+  padding: 28px;
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+/* Typography */
+
+.master-theorem h1 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.master-theorem h2 {
+  font-size: 22px;
+  font-weight: 600;
+  margin: 16px 0;
+}
+
+.master-theorem h3 {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--muted);
+  margin: 16px 0 8px;
+}
+
+.master-theorem p {
+  margin: 8px 0;
+  color: var(--muted);
+}
+
+.recurrence {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.complexity {
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--accent);
+  margin: 12px 0 20px;
+}
+
+.invalid {
+  color: var(--accent);
+}
+
+/* Inputs */
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 20px 0 4px;
+}
+
+.master-theorem label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1 1 0;
+  min-width: 140px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.master-theorem input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 8px 10px;
+  background: #1e1e1e;
+  color: #e0e0e0;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 150ms;
+}
+
+.master-theorem input:focus {
+  border-color: var(--accent);
+}
+
+/* Chart */
+
+.chart {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.chart-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.chart-label {
+  flex: 0 0 64px;
+  text-align: right;
+  font-size: 13px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.chart-track {
+  flex: 1;
+  height: 22px;
+  background: #1e1e1e;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.chart-bar {
+  height: 100%;
+  border-radius: 5px;
+  transition:
+    width 200ms ease,
+    background-color 200ms ease;
+}
+
+/* Buttons */
+
+.presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+.master-theorem button {
+  padding: 7px 14px;
+  background: #303030;
+  color: #e0e0e0;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition:
+    background 150ms,
+    border-color 150ms;
+}
+
+.master-theorem button:hover {
+  background: #3a3a3a;
+  border-color: var(--accent);
+}
